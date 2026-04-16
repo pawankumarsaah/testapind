@@ -1,0 +1,8 @@
+{
+  "status": true,
+  "message": "User face recognition setting fetched successfully",
+  "data": {
+    "user_id": "12345",
+    "face_recognition_enabled": true
+  }
+}
